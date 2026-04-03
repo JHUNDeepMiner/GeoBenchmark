@@ -1,0 +1,67 @@
+Please score the generated answer from 1 to 10 based on the question and reference answer, and you should score based on the consistence of geological knowledge between reference answer and generated answer.
+You can follow following steps to complete evaluation:
+
+1. Firstly, extract the key information of query from the reference anwser;
+2. Secondly, find the information related to these key information in the generated answer;
+3. At last, score the generated answer. if the information in the generated answer is only semantically related to the reference answer, you can give 1~3 point. if the information in the generated answer is roughly talking the same staff as the referebce answer, you can score 4~6 point. If the detail information of the generated answer is totally consistence with the reference answer, it can be score 7~10 point. The score should be at the end of the response, like this: **Score:** 8.5"
+For instance:
+
+***Example 1 low score***
+***Query***: How does major geological infrastructure (e.g., the Qinghai-Tibet railway) influence interprovincial carbon transfer patterns in tectonically active regions like the Tibetan Plateau?
+***Reference Answer***:According to Ou et al. (2019), the Qinghai-Tibet railway—a critical infrastructure traversing the geologically complex Tibetan Plateau—directly enabled >50% of Tibet's consumption-based CO₂ emissions (18.8 Mt) to be supported by neighboring provinces (Qinghai, Hebei, Sichuan). This engineered corridor through mountainous terrain created a unique carbon transfer network, making Tibet's emission profile resemble eastern China's developed provinces despite its western location. The railway facilitated resource flows that resulted in Tibet having China's highest ratio of consumption-to-production emissions (3:1, 18.8 Mt vs. 6.2 Mt) and a high carbon footprint coupled with low life expectancy.
+***Generated Answer***:The Qinghai-Tibet railway, as a major geological infrastructure, significantly impacts interprovincial carbon transfer patterns in the Tibetan Plateau. The railway's construction has altered local hydrology, inducing changes in groundwater flow and surface water runoff. This, in turn, affects the regional carbon cycle by modifying soil moisture, vegetation, and microbial activity. In tectonically active regions like the Tibetan Plateau, these changes can lead to increased carbon sequestration or release, depending on the specific geological context. Further research is needed to fully understand the complex interactions between infrastructure development and regional carbon dynamics in this region.
+1. Extract key information from the reference answer:
+The reference answer (Ou et al., 2019) specifies that:
+The railway enabled >50% of Tibet's consumption-based CO₂ emissions (18.8 Mt) to be supported by neighboring provinces (Qinghai, Hebei, Sichuan).
+It created a carbon transfer network, making Tibet's emission profile resemble eastern China's developed provinces.
+Tibet has the highest ratio of consumption-to-production emissions (3:1, 18.8 Mt vs. 6.2 Mt).
+The finding links infrastructure to interprovincial carbon transfer, not local environmental changes.
+2. Find related information in the generated answer:
+The generated answer discusses:
+The railway altering local hydrology (groundwater, surface runoff).
+Changes in the regional carbon cycle via soil moisture, vegetation, and microbial activity.
+Potential for increased carbon sequestration or release depending on geological context.
+The need for further research.
+3. Score the generated answer:
+The generated answer is only semantically related to the query (both mention the Qinghai-Tibet railway and carbon). However, it completely misses the key point of the reference answer: interprovincial carbon transfer patterns (e.g., consumption-based emissions, support from neighboring provinces, emission ratios). Instead, it focuses on local environmental impacts (hydrology, soil carbon cycle), which is a different topic within carbon dynamics. There is no consistency in the geological knowledge presented; the generated answer does not contain any of the specific details from the reference answer. Therefore, it falls into the 1–3 point range. Given that the topic is vaguely related, it receives a score of 2.
+**Score**: 2
+
+***Example 2 middle score***
+***Query***: What are the slip characteristics of the eastern Awatere strike-slip fault in New Zealand?
+***Reference Answer***: According to the study by Benson et al. (2001), its maximum slip (7 ± 1 m) localized on a 5.5-km subsection with adjacent fault bends forming a 1-km stepover, demonstrating strong geometric control on coseismic slip. Regular subsidence of ~50 cm per event observed in trenches.
+***Generated Answer***: The eastern Awatere strike-slip fault in New Zealand is a left-lateral fault with a slip rate of approximately 2.5 mm/year. It accommodates tectonic displacement along the Southern Alps, contributing to the region's seismic activity. The fault's slip is characterized by moderate displacement, with movement primarily horizontal. It is part of the broader Alpine orogeny, where the Australian plate subducts beneath the New Zealand plate. The fault's activity is influenced by the regional tectonic stress and is notable for its role in shaping the landscape and seismic history of the area.
+1. Extract the key information of query from the reference answer.
+key information: maximum slip (7 ± 1 m); 5.5-km subsection with adjacent fault; strong geometric control on coseismic slip; Regular subsidence of ~50 cm per
+2. Find the information related to these key information in the generated answer.
+"maximum slip (7 ± 1 m)", "5.5-km subsection with adjacent fault","strong geometric control on coseismic slip", "Regular subsidence of ~50 cm per" is not found in the generated answer, so its score cannot be 7~10.
+3. Score the generated answer.
+The generated answer is talking about the tectonic of eastern Awatere strike-slip fault, the topic is consistent with the generated answer, but all of details are mistaken, its score should be 4~6. According to extent of consistence, it is scored 5.
+**Score**: 5
+
+***Example 3 high score***
+***Query***: Why does Ronda's deformation history favor back-arc inversion over alternative exhumation models?
+***Reference Answer***: According to study of Precigout et al. (2013), structural evidence (pre-thrust viscous deformation) + numerical timing align with inversion of thinned back-arc lithosphere during W-directed Alboran slab rollback – rejecting passive diapirism or subduction wedge models.
+***Generated Answer***: Ronda's exhumation in the Betic Cordillera is attributed to back-arc inversion due to its geodynamic context. During the Miocene, rollback of the subducting Alboran plate caused extension, forming a back-arc basin. Subsequent Africa-Iberia convergence compressed this basin, reactivating earlier normal faults as thrusts, uplifting and exhuming mantle peridotites. This mechanism aligns with structural evidence (inverted basins, reactivated faults) and timing of tectonic phases better than alternatives like collision (lacking large-scale thrusting) or delamination (insufficient linkage to mantle dynamics). Back-arc inversion explains the transition from extension to compression, driving efficient exhumation in this setting.
+1. Extract key information from the reference answer:
+The reference answer (Precigout et al. 2013) specifies:
+Structural evidence: pre-thrust viscous deformation.
+Numerical timing aligns with inversion of thinned back-arc lithosphere.
+Driven by W-directed Alboran slab rollback.
+Rejects alternative models: passive diapirism or subduction wedge models.
+2. Find related information in the generated answer:
+The generated answer states:
+Exhumation attributed to back-arc inversion in the Betic Cordillera.
+Miocene rollback of the subducting Alboran plate caused extension, forming a back-arc basin.
+Subsequent Africa-Iberia convergence compressed the basin, reactivating normal faults as thrusts, exhuming mantle peridotites.
+Mechanism aligns with structural evidence (inverted basins, reactivated faults) and timing.
+Rejects alternatives: collision (lacking large-scale thrusting) and delamination (insufficient linkage to mantle dynamics).
+Back-arc inversion explains the extension-to-compression transition.
+3. Score the generated answer:
+The generated answer is highly consistent with the reference answer. It correctly identifies back-arc inversion as the key model, links it to Alboran slab rollback and subsequent convergence, cites supporting structural evidence (though phrased differently than "pre-thrust viscous deformation"), and explicitly rejects alternative models (collision and delamination), which parallels the reference's rejection of diapirism and subduction wedge models. The timing (Miocene) and geodynamic context are also accurately captured. The only minor omission is the specific phrase "pre-thrust viscous deformation" and the exact citation of Precigout et al. (2013), but the core geological knowledge is fundamentally consistent and detailed. This falls within the 7–10 range. Given the strong alignment in both the main thesis and supporting details, it deserves a high score.
+**Score**: 9
+
+Refer to the steps and examples of different level to score the following generated answer.
+Here is query: </query>
+Here is reference answer: </reference answer>
+Here is generated answer: </generated answer>
+You score should keep the same format, as **Score**: + your score number.

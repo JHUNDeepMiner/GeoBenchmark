@@ -1,0 +1,1 @@
+Here is a querry:\n</Question>\nPlease give me a answer based on the geological knowledge in the geological paper abstract below:\n</Abstract>.\n The length of the answer should be no more 100 words.
