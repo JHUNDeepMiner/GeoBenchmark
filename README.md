@@ -19,6 +19,33 @@ This project is a testing benchmark for intelligent agents in the geoscience dom
 1. Run `python main.py` to execute RAG and LLM calls.
 2. Run `python eval.py` to evaluate the results using an LLM judge.
 
+## Environment Setup
+
+1. Create and activate a Python virtual environment:
+   - macOS / Linux:
+     ```bash
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
+   - Windows:
+     ```powershell
+     python -m venv venv
+     .\venv\Scripts\Activate.ps1
+     ```
+2. Install required dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Configure the OpenAI-compatible API settings in `main.py` or `utils.py`:
+   - Set `api_key` in `main.py` or `openai_api_key` in `eval.py`.
+   - Update `url` or `openai_api_base` to point to your model server.
+4. Ensure the prompt files and data files exist before running the scripts:
+   - `prompt/p1.txt`, `prompt/p2.txt`, `prompt/p3.txt`
+   - `data/GeoQ&A.json`
+   - `data/pdf_info.json`
+
+> Tip: Use `python -m pip install --upgrade pip` before installing dependencies if you see package installation issues.
+
 ## License
 
 This project is licensed under the MIT License. See `MIT License.txt` for details.
