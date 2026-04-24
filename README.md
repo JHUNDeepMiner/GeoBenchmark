@@ -7,7 +7,7 @@ This project is a testing benchmark for intelligent agents in the geoscience dom
 - `main.py`: The main script to perform RAG and LLM calls.
 - `eval.py`: The evaluation script that uses an LLM judge to assess performance.
 - `data/GeoQ&A.json`: The Q&A dataset containing geoscience questions and answers.
-- `data/pdf_info.json`: The foundational database with PDF information.[pdf_info.json](https://pan.quark.cn/s/385312639d6b?pwd=SQER)
+- `data/pdf_info.json`: The foundational database with PDF information, [click here for download](https://pan.quark.cn/s/385312639d6b?pwd=SQER)
 - `prompt/`: Directory containing prompt files for evaluation and other purposes.
   - `eval260316.txt`
   - `p1.txt`
