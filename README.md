@@ -1,6 +1,3 @@
-已整理 Markdown 格式，并在末尾新增 **Citation（论文引用）**，可直接替换原 README：
-
-````markdown
 # GeoE: A Geoscience Domain Intelligent Agent Testing Benchmark
 
 GeoE is a benchmark for evaluating intelligent agents in the geoscience domain. It assesses the performance of Retrieval-Augmented Generation (RAG) systems and Large Language Models (LLMs) in answering geoscience-related questions.
@@ -86,4 +83,3 @@ Chen, Q., Zhou, D., Duan, D. *et al.* Geological expert: a benchmark for the lar
 ## License
 
 This project is licensed under the MIT License. See [MIT License.txt](MIT%20License.txt) for details.
-````
